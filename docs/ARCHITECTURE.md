@@ -1,6 +1,6 @@
 # Architecture Diagrams
 
-## 1. Microservices Architecture (End-to-End Flow)
+## 1. Microservices Architecture (End-to-End Flow).
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────┐
